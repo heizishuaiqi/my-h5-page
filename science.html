@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>科普知识 - 医保社保知识科普</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>医保科普知识</h1>
+
+        <!-- 操作按钮 -->
+        <div style="display: flex; gap: 12px; margin-bottom: 24px;">
+            <button onclick="expandAllAnswers()" style="
+                flex: 1;
+                padding: 10px;
+                background-color: var(--md-sys-color-primary-container);
+                color: var(--md-sys-color-on-primary-container);
+                border: none;
+                border-radius: 8px;
+                cursor: pointer;
+                font-size: 14px;
+            ">展开全部</button>
+            <button onclick="collapseAllAnswers()" style="
+                flex: 1;
+                padding: 10px;
+                background-color: var(--md-sys-color-surface-variant);
+                color: var(--md-sys-color-on-surface-variant);
+                border: none;
+                border-radius: 8px;
+                cursor: pointer;
+                font-size: 14px;
+            ">收起全部</button>
+        </div>
+
+        <div class="qa-list">
+            <!-- 问答项目1 - 完全照抄原生数据 -->
+            <div class="qa-item">
+                <div class="question" onclick="toggleAnswer(this)">
+                    <span class="icon" style="color: #4CAF50;">🏥</span>
+                    <h3>什么是基本医疗保险？</h3>
+                    <span class="toggle">▼</span>
+                </div>
+                <div class="answer">
+                    <p>基本医疗保险是国家建立的社会保障制度，由用人单位、个人、集体组织和政府等按照国家规定缴纳资金，形成医疗保险基金，为参保群众就医提供保障。分为职工基本医疗保险和城乡居民基本医疗保险两种类型。</p>
+                    <p><strong>简单说就是：</strong>大家一起出钱建个"医疗基金池"，谁生病了就可以从里面报销医疗费，减轻看病负担。</p>
+                </div>
+            </div>
+
+            <!-- 问答项目2 -->
+            <div class="qa-item">
+                <div class="question" onclick="toggleAnswer(this)">
+                    <span class="icon" style="color: #F44336;">❤️</span>
+                    <h3>参加医疗保险有什么好处？</h3>
+                    <span class="toggle">▼</span>
+                </div>
+                <div class="answer">
+                    <p>参加基本医疗保险可以享受基本医保、大病保险（不需另外缴费）或大额医疗统筹支付、医疗救助三重保障，能极大地减轻看病负担，不用担心因病致贫、因病返贫。</p>
+                    <p><strong>好处很明显：</strong>生病住院不用愁，医保帮你分担大部分费用，让普通家庭也能看得起病。</p>
+                </div>
+            </div>
+
+            <!-- 问答项目3 -->
+            <div class="qa-item">
+                <div class="question" onclick="toggleAnswer(this)">
+                    <span class="icon" style="color: #2196F3;">💰</span>
+                    <h3>职工医保和居民医保缴费有啥区别？</h3>
+                    <span class="toggle">▼</span>
+                </div>
+                <div class="answer">
+                    <p>职工医保由单位和个人按上年度工资收入的一定比例共同缴纳；居民医保由个人按年度缴费标准每年缴纳一次，政府给予补助。</p>
+                    <p><strong>举个例子：</strong>某地区居民医保个人缴费标准为320元/年，财政补助610元/年。</p>
+                    <p><strong>简单理解：</strong>职工医保是按月交，单位帮你交大头；居民医保是按年交，政府补贴一大部分。</p>
+                </div>
+            </div>
+
+            <!-- 问答项目4 -->
+            <div class="qa-item">
+                <div class="question" onclick="toggleAnswer(this)">
+                    <span class="icon" style="color: #673AB7;">👴</span>
+                    <h3>职工医保退休后还要交钱吗？</h3>
+                    <span class="toggle">▼</span>
+                </div>
+                <div class="answer">
+                    <p>职工医保在缴纳规定年限后就能享受退休免缴待遇，也就是退休后不用缴费但可继续享受医保待遇。居民医保则不存在退休免缴待遇，每年必须按时缴费才能够享受待遇。</p>
+                    <p><strong>通俗讲：</strong>职工医保交够年限就可以"终身免费"享受；居民医保需要"年年交费年年享受"。</p>
+                </div>
+            </div>
+
+            <!-- 问答项目5 -->
+            <div class="qa-item">
+                <div class="question" onclick="toggleAnswer(this)">
+                    <span class="icon" style="color: #FF9800;">⚠️</span>
+                    <h3>发现重复参保怎么办？</h3>
+                    <span class="toggle">▼</span>
+                </div>
+                <div class="answer">
+                    <p>参保人员只能选择在一个统筹区参加一种基本医疗保险。重复参保的，原则上保留就业地或常住地（学生为学籍地）的参保关系，跨制度重复参保且连续参加职工医保一年以上的，原则上保留职工医保参保关系。</p>
+                    <p><strong>简单说：</strong>一个人只能参加一份医保，如果重复了要及时处理，一般保留工作地或常住地的那一份。</p>
+                </div>
+            </div>
+
+            <!-- 问答项目6 -->
+            <div class="qa-item">
+                <div class="question" onclick="toggleAnswer(this)">
+                    <span class="icon" style="color: #009688;">📋</span>
+                    <h3>医保目录包括哪些？</h3>
+                    <span class="toggle">▼</span>
+                </div>
+                <div class="answer">
+                    <p>医保目录包括医保药品目录、诊疗项目目录和医疗服务设施范围目录。医保药品目录分为甲类和乙类，甲类药品全额纳入报销范围，乙类药品需个人自付一定比例。</p>
+                    <p><strong>通俗解释：</strong>医保目录就像一份"购物清单"，只有清单上的药品、治疗项目才能报销，甲类药品报销比例更高。</p>
+                </div>
+            </div>
+
+            <!-- 问答项目7 -->
+            <div class="qa-item">
+                <div class="question" onclick="toggleAnswer(this)">
+                    <span class="icon" style="color: #F44336;">🚫</span>
+                    <h3>哪些医疗费用不能报销？</h3>
+                    <span class="toggle">▼</span>
+                </div>
+                <div class="answer">
+                    <p>以下费用医保不予报销：非定点医疗机构就医（除急诊外）、应当由第三人负担的、属于工伤事故的、非医保目录内的以及属于公共卫生服务的医疗费用。</p>
+                    <p><strong>记住几个关键点：</strong>不是定点医院不报销、交通事故等第三方责任不报销、工伤有专门保险不用医保、超出医保目录的自费项目不报销。</p>
+                </div>
+            </div>
+
+            <!-- 问答项目8 -->
+            <div class="qa-item">
+                <div class="question" onclick="toggleAnswer(this)">
+                    <span class="icon" style="color: #3F51B5;">🌍</span>
+                    <h3>异地就医怎么报销？</h3>
+                    <span class="toggle">▼</span>
+                </div>
+                <div class="answer">
+                    <p>异地就医需要先进行备案，然后在就医地选择定点医疗机构就医，产生的医疗费用可以通过医保信息系统直接结算，或者返回参保地申请手工报销。</p>
+                    <p><strong>操作步骤：</strong>先备案→选定点医院→看病直接刷卡结算。如果没有备案或者医院不能直接结算，就需要先自己垫付，然后回老家报销。</p>
+                </div>
+            </div>
+
+            <!-- 问答项目9 -->
+            <div class="qa-item">
+                <div class="question" onclick="toggleAnswer(this)">
+                    <span class="icon" style="color: #E91E63;">⏰</span>
+                    <h3>医保断缴有什么影响？</h3>
+                    <span class="toggle">▼</span>
+                </div>
+                <div class="answer">
+                    <p>医保中断缴费期间不能享受医疗报销等医保待遇。职工医保为按月计算，一旦中断，很快会在次月被停止享受待遇。</p>
+                    <p><strong>后果很直接：</strong>断缴期间生病了医保不管，所有费用都要自己承担。所以一定要及时续缴，避免出现保障空档期。</p>
+                </div>
+            </div>
+
+            <!-- 问答项目10 -->
+            <div class="qa-item">
+                <div class="question" onclick="toggleAnswer(this)">
+                    <span class="icon" style="color: #4CAF50;">🛡️</span>
+                    <h3>退休人员如何享受医保待遇？</h3>
+                    <span class="toggle">▼</span>
+                </div>
+                <div class="answer">
+                    <p>职工医保在缴纳规定年限后就能享受退休免缴待遇，即退休后不用缴费但可继续享受医保待遇。居民医保则不存在退休免缴待遇，每年必须按时缴费才能够享受待遇。</p>
+                    <p><strong>退休人员的福利：</strong>如果是职工医保且缴费年限够了，退休后看病依然能报销，不用再交钱；如果是居民医保，退休了还是要年年交费。</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 底部间距 -->
+        <div style="height: 100px;"></div>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

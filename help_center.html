@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>帮助中心 - 医保社保知识科普</title>
+    <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>帮助中心</h1>
+        <p class="text-center" style="color: var(--md-sys-color-on-surface-variant); margin-bottom: 24px;">常见问题和使用帮助</p>
+
+        <!-- 快速入口 -->
+        <div class="content-card">
+            <h3>🚀 快速入口</h3>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
+                <div style="padding: 16px; background-color: var(--green-bg); color: white; border-radius: 8px; text-align: center; cursor: pointer;" onclick="document.getElementById('usage-guide').scrollIntoView({behavior: 'smooth'})">
+                    <div style="font-size: 32px; margin-bottom: 8px;">📖</div>
+                    <h4 style="margin: 0;">使用指南</h4>
+                </div>
+                <div style="padding: 16px; background-color: var(--blue-bg); color: white; border-radius: 8px; text-align: center; cursor: pointer;" onclick="document.getElementById('faq').scrollIntoView({behavior: 'smooth'})">
+                    <div style="font-size: 32px; margin-bottom: 8px;">❓</div>
+                    <h4 style="margin: 0;">常见问题</h4>
+                </div>
+                <div style="padding: 16px; background-color: var(--purple-bg); color: white; border-radius: 8px; text-align: center; cursor: pointer;" onclick="document.getElementById('features').scrollIntoView({behavior: 'smooth'})">
+                    <div style="font-size: 32px; margin-bottom: 8px;">⚡</div>
+                    <h4 style="margin: 0;">功能介绍</h4>
+                </div>
+                <div style="padding: 16px; background-color: var(--orange-bg); color: white; border-radius: 8px; text-align: center; cursor: pointer;" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">
+                    <div style="font-size: 32px; margin-bottom: 8px;">📞</div>
+                    <h4 style="margin: 0;">联系我们</h4>
+                </div>
+            </div>
+        </div>
+
+        <!-- 使用指南 -->
+        <div class="content-card" id="usage-guide">
+            <h3>📖 使用指南</h3>
+
+            <h4>🏠 首页功能</h4>
+            <ul>
+                <li><strong>快速查询：</strong>点击相应卡片即可进入对应功能页面</li>
+                <li><strong>精彩资讯：</strong>点击新闻条目查看详细内容</li>
+                <li><strong>搜索功能：</strong>部分页面支持关键词搜索</li>
+            </ul>
+
+            <h4>📚 科普知识</h4>
+            <ul>
+                <li><strong>问答展开：</strong>点击问题标题展开或收起答案</li>
+                <li><strong>批量操作：</strong>使用"展开全部"或"收起全部"按钮</li>
+                <li><strong>内容搜索：</strong>使用浏览器搜索功能查找关键词</li>
+            </ul>
+
+            <h4>👤 个人中心</h4>
+            <ul>
+                <li><strong>应用信息：</strong>查看当前版本和功能介绍</li>
+                <li><strong>政策文档：</strong>查看隐私政策和用户协议</li>
+                <li><strong>帮助支持：</strong>获取使用帮助和联系方式</li>
+            </ul>
+        </div>
+
+        <!-- 功能介绍 -->
+        <div class="content-card" id="features">
+            <h3>⚡ 主要功能介绍</h3>
+
+            <div class="qa-list">
+                <div class="qa-item">
+                    <div class="question" onclick="toggleAnswer(this)">
+                        <span class="icon">🧮</span>
+                        <h3>个税计算器</h3>
+                        <span class="toggle">▼</span>
+                    </div>
+                    <div class="answer">
+                        <ul>
+                            <li><strong>功能：</strong>基于2025年最新税率表计算个人所得税</li>
+                            <li><strong>输入：</strong>月收入、社保公积金、专项附加扣除等</li>
+                            <li><strong>输出：</strong>月税额、税后收入、年度税务情况</li>
+                            <li><strong>特色：</strong>支持专项附加扣除，结果准确可靠</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="qa-item">
+                    <div class="question" onclick="toggleAnswer(this)">
+                        <span class="icon">💰</span>
+                        <h3>最低工资查询</h3>
+                        <span class="toggle">▼</span>
+                    </div>
+                    <div class="answer">
+                        <ul>
+                            <li><strong>覆盖范围：</strong>全国31个省市自治区</li>
+                            <li><strong>数据更新：</strong>2025年最新标准</li>
+                            <li><strong>分类显示：</strong>按档次显示不同地区标准</li>
+                            <li><strong>搜索功能：</strong>支持省市名称快速搜索</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="qa-item">
+                    <div class="question" onclick="toggleAnswer(this)">
+                        <span class="icon">📊</span>
+                        <h3>缴费比例查询</h3>
+                        <span class="toggle">▼</span>
+                    </div>
+                    <div class="answer">
+                        <ul>
+                            <li><strong>险种覆盖：</strong>五险一金完整比例</li>
+                            <li><strong>详细说明：</strong>单位和个人缴费分别显示</li>
+                            <li><strong>计算示例：</strong>提供具体计算案例</li>
+                            <li><strong>政策解读：</strong>缴费基数和相关规定说明</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="qa-item">
+                    <div class="question" onclick="toggleAnswer(this)">
+                        <span class="icon">💊</span>
+                        <h3>药品目录</h3>
+                        <span class="toggle">▼</span>
+                    </div>
+                    <div class="answer">
+                        <ul>
+                            <li><strong>分类说明：</strong>甲、乙、丙类药品详细介绍</li>
+                            <li><strong>报销比例：</strong>不同类别药品报销标准</li>
+                            <li><strong>查询指南：</strong>如何查询药品是否在目录内</li>
+                            <li><strong>用药建议：</strong>合理用药和费用控制建议</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 常见问题 -->
+        <div class="content-card" id="faq">
+            <h3>❓ 常见问题</h3>
+
+            <div class="qa-list">
+                <div class="qa-item">
+                    <div class="question" onclick="toggleAnswer(this)">
+                        <span class="icon">📱</span>
+                        <h3>应用运行缓慢或卡顿怎么办？</h3>
+                        <span class="toggle">▼</span>
+                    </div>
+                    <div class="answer">
+                        <h4>可能原因和解决方法：</h4>
+                        <ul>
+                            <li><strong>网络问题：</strong>检查网络连接，尝试切换网络</li>
+                            <li><strong>内存不足：</strong>清理手机内存，关闭其他应用</li>
+                            <li><strong>版本问题：</strong>检查并更新到最新版本</li>
+                            <li><strong>缓存问题：</strong>清除应用缓存或重启应用</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="qa-item">
+                    <div class="question" onclick="toggleAnswer(this)">
+                        <span class="icon">🔢</span>
+                        <h3>个税计算结果准确吗？</h3>
+                        <span class="toggle">▼</span>
+                    </div>
+                    <div class="answer">
+                        <p><strong>准确性保证：</strong></p>
+                        <ul>
+                            <li>基于2025年最新个人所得税法</li>
+                            <li>使用官方税率表和计算公式</li>
+                            <li>支持最新的专项附加扣除政策</li>
+                            <li>结果仅供参考，具体以税务部门为准</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="qa-item">
+                    <div class="question" onclick="toggleAnswer(this)">
+                        <span class="icon">🔄</span>
+                        <h3>数据多久更新一次？</h3>
+                        <span class="toggle">▼</span>
+                    </div>
+                    <div class="answer">
+                        <ul>
+                            <li><strong>政策数据：</strong>根据官方政策变化及时更新</li>
+                            <li><strong>工资标准：</strong>各地调整后会在1个月内更新</li>
+                            <li><strong>税率表：</strong>跟随国家税收政策变化更新</li>
+                            <li><strong>新闻资讯：</strong>定期更新热点资讯</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="qa-item">
+                    <div class="question" onclick="toggleAnswer(this)">
+                        <span class="icon">🔒</span>
+                        <h3>个人隐私如何保护？</h3>
+                        <span class="toggle">▼</span>
+                    </div>
+                    <div class="answer">
+                        <ul>
+                            <li><strong>数据本地化：</strong>计算数据仅在本地处理，不上传服务器</li>
+                            <li><strong>最小收集：</strong>仅收集必要的设备和使用信息</li>
+                            <li><strong>安全传输：</strong>所有网络传输都经过加密</li>
+                            <li><strong>合规处理：</strong>严格遵守相关隐私保护法规</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="qa-item">
+                    <div class="question" onclick="toggleAnswer(this)">
+                        <span class="icon">💡</span>
+                        <h3>如何提建议或反馈问题？</h3>
+                        <span class="toggle">▼</span>
+                    </div>
+                    <div class="answer">
+                        <p><strong>反馈渠道：</strong></p>
+                        <ul>
+                            <li><strong>邮件反馈：</strong>feedback@medical-knowledge.com</li>
+                            <li><strong>应用商店：</strong>在应用商店评价区留言</li>
+                            <li><strong>官方QQ群：</strong>123456789</li>
+                            <li><strong>微信公众号：</strong>关注"医保社保助手"</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 联系我们 -->
+        <div class="content-card" id="contact">
+            <h3>📞 联系我们</h3>
+
+            <div style="display: grid; gap: 16px;">
+                <div style="display: flex; align-items: center; padding: 16px; background-color: var(--md-sys-color-surface-variant); border-radius: 8px;">
+                    <div style="width: 48px; height: 48px; background-color: var(--green-bg); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-right: 16px; font-size: 24px;">📧</div>
+                    <div>
+                        <h4 style="margin: 0;">客服邮箱</h4>
+                        <p style="margin: 4px 0 0 0; font-size: 14px;">service@medical-knowledge.com</p>
+                    </div>
+                </div>
+
+                <div style="display: flex; align-items: center; padding: 16px; background-color: var(--md-sys-color-surface-variant); border-radius: 8px;">
+                    <div style="width: 48px; height: 48px; background-color: var(--blue-bg); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-right: 16px; font-size: 24px;">📱</div>
+                    <div>
+                        <h4 style="margin: 0;">官方QQ群</h4>
+                        <p style="margin: 4px 0 0 0; font-size: 14px;">123456789（医保社保交流群）</p>
+                    </div>
+                </div>
+
+                <div style="display: flex; align-items: center; padding: 16px; background-color: var(--md-sys-color-surface-variant); border-radius: 8px;">
+                    <div style="width: 48px; height: 48px; background-color: var(--purple-bg); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-right: 16px; font-size: 24px;">⏰</div>
+                    <div>
+                        <h4 style="margin: 0;">工作时间</h4>
+                        <p style="margin: 4px 0 0 0; font-size: 14px;">周一至周五 9:00-18:00</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 版本信息 -->
+        <div class="content-card">
+            <h3>ℹ️ 版本信息</h3>
+            <div style="background-color: var(--md-sys-color-primary-container); padding: 16px; border-radius: 8px;">
+                <div style="display: flex; justify-content: space-between; margin-bottom: 8px;">
+                    <span>当前版本：</span>
+                    <span style="font-weight: 600;">V1.0.5</span>
+                </div>
+                <div style="display: flex; justify-content: space-between; margin-bottom: 8px;">
+                    <span>更新时间：</span>
+                    <span>2025-01-15</span>
+                </div>
+                <div style="display: flex; justify-content: space-between;">
+                    <span>应用大小：</span>
+                    <span>约15MB</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 底部间距 -->
+        <div style="height: 100px;"></div>
+    </div>
+
+    <!-- 返回按钮 -->
+    <button class="back-button" onclick="goBack()">←</button>
+
+    <script src="/assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>五险一金缴纳比例详情 - 医保社保知识科普</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>五险一金缴纳比例详情</h1>
+
+        <!-- 汇总表 - 与原生完全一致 -->
+        <div class="data-table">
+            <div class="table-content">
+                <!-- 表头 -->
+                <div class="table-row">
+                    <div class="table-cell header" style="flex: 1.5;">分类</div>
+                    <div class="table-cell header" style="flex: 1; text-align: center;">单位比例</div>
+                    <div class="table-cell header" style="flex: 1; text-align: center;">个人比例</div>
+                </div>
+
+                <!-- 数据行 - 使用原生getInsuranceData()的完全相同数据 -->
+                <div class="table-row">
+                    <div class="table-cell" style="flex: 1.5; display: flex; align-items: center;">
+                        <span style="color: #4CAF50; margin-right: 8px; font-size: 18px;">👴</span>
+                        <span style="font-weight: 500;">养老保险</span>
+                    </div>
+                    <div class="table-cell" style="flex: 1; text-align: center;">20%</div>
+                    <div class="table-cell" style="flex: 1; text-align: center;">8%</div>
+                </div>
+
+                <div class="table-row">
+                    <div class="table-cell" style="flex: 1.5; display: flex; align-items: center;">
+                        <span style="color: #F44336; margin-right: 8px; font-size: 18px;">🏥</span>
+                        <span style="font-weight: 500;">医疗保险</span>
+                    </div>
+                    <div class="table-cell" style="flex: 1; text-align: center;">10%</div>
+                    <div class="table-cell" style="flex: 1; text-align: center;">2%</div>
+                </div>
+
+                <div class="table-row">
+                    <div class="table-cell" style="flex: 1.5; display: flex; align-items: center;">
+                        <span style="color: #E91E63; margin-right: 8px; font-size: 18px;">🤱</span>
+                        <span style="font-weight: 500;">生育保险</span>
+                    </div>
+                    <div class="table-cell" style="flex: 1; text-align: center;">0.8%</div>
+                    <div class="table-cell" style="flex: 1; text-align: center;">个人不用出</div>
+                </div>
+
+                <div class="table-row">
+                    <div class="table-cell" style="flex: 1.5; display: flex; align-items: center;">
+                        <span style="color: #FF9800; margin-right: 8px; font-size: 18px;">⚕️</span>
+                        <span style="font-weight: 500;">工伤保险</span>
+                    </div>
+                    <div class="table-cell" style="flex: 1; text-align: center;">0.2-1.4%</div>
+                    <div class="table-cell" style="flex: 1; text-align: center;">个人不用出</div>
+                </div>
+
+                <div class="table-row">
+                    <div class="table-cell" style="flex: 1.5; display: flex; align-items: center;">
+                        <span style="color: #03A9F4; margin-right: 8px; font-size: 18px;">💼</span>
+                        <span style="font-weight: 500;">失业保险</span>
+                    </div>
+                    <div class="table-cell" style="flex: 1; text-align: center;">2%</div>
+                    <div class="table-cell" style="flex: 1; text-align: center;">1%</div>
+                </div>
+
+                <div class="table-row">
+                    <div class="table-cell" style="flex: 1.5; display: flex; align-items: center;">
+                        <span style="color: #9C27B0; margin-right: 8px; font-size: 18px;">🏠</span>
+                        <span style="font-weight: 500;">住房公积金</span>
+                    </div>
+                    <div class="table-cell" style="flex: 1; text-align: center;">5-12%</div>
+                    <div class="table-cell" style="flex: 1; text-align: center;">5-12%</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 各项详情标题 -->
+        <h2 style="font-size: 18px; font-weight: bold; color: var(--md-sys-color-primary); padding: 24px 0 8px 0; margin: 0;">各项详情</h2>
+
+        <!-- 养老保险详情 - 完全照抄原生数据 -->
+        <div class="qa-item" style="margin-bottom: 16px;">
+            <div class="question" onclick="toggleAnswer(this)" style="padding: 20px 16px; cursor: pointer; display: flex; align-items: center; justify-content: space-between;">
+                <div style="display: flex; align-items: center; flex: 1;">
+                    <div style="width: 40px; height: 40px; background-color: #4CAF50; border-radius: 8px; display: flex; align-items: center; justify-content: center; margin-right: 16px;">
+                        <span style="color: white; font-size: 18px;">👴</span>
+                    </div>
+                    <div style="flex: 1;">
+                        <h3 style="margin: 0 0 4px 0; font-weight: bold; font-size: 16px;">养老保险</h3>
+                        <p style="margin: 0; font-size: 14px; color: #666; line-height: 1.4;">最高累计交满20年, 退休后终身享受养老金</p>
+                    </div>
+                </div>
+                <span class="toggle" style="color: #666; font-size: 14px; margin-left: 12px;">▼</span>
+            </div>
+            <div class="answer">
+                <div style="padding-bottom: 16px; border-bottom: 1px solid #eee; margin-bottom: 16px;"></div>
+
+                <div style="margin-bottom: 12px;">
+                    <p style="font-weight: bold; color: var(--md-sys-color-primary); margin-bottom: 8px;">特点</p>
+                    <p>可中断, 多缴多得</p>
+                </div>
+
+                <div style="margin-bottom: 12px;">
+                    <p style="font-weight: bold; color: var(--md-sys-color-primary); margin-bottom: 8px;">领取条件</p>
+                    <p>① 女职工50周岁 (灵活就业55周岁), 女干部55周岁, 男性60周岁;</p>
+                    <p>② 退休前累计缴纳满15年</p>
+                </div>
+
+                <div style="margin-bottom: 12px;">
+                    <p style="font-weight: bold; color: var(--md-sys-color-primary); margin-bottom: 8px;">重点</p>
+                    <p>① 已满16周岁未到国家规定退休年龄可买 (女性50周岁, 男性60周岁);</p>
+                    <p>② 到了退休年龄累计还不满15年的, 不支持一次性补缴, 可以办理延迟退休后继续购买, 购买5年后还不满15年的, 再一次性缴剩下的年限;</p>
+                    <p>③ 缴费基数越高、年限越长, 领取的钱越多</p>
+                </div>
+
+                <div style="margin-bottom: 12px;">
+                    <p style="font-weight: bold; color: var(--md-sys-color-primary); margin-bottom: 8px;">计算公式</p>
+                    <p>退休金 = 基础养老金 + 个人账户养老金</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 医疗保险详情 - 完全照抄原生数据 -->
+        <div class="qa-item" style="margin-bottom: 16px;">
+            <div class="question" onclick="toggleAnswer(this)" style="padding: 20px 16px; cursor: pointer; display: flex; align-items: center; justify-content: space-between;">
+                <div style="display: flex; align-items: center; flex: 1;">
+                    <div style="width: 40px; height: 40px; background-color: #F44336; border-radius: 8px; display: flex; align-items: center; justify-content: center; margin-right: 16px;">
+                        <span style="color: white; font-size: 18px;">🏥</span>
+                    </div>
+                    <div style="flex: 1;">
+                        <h3 style="margin: 0 0 4px 0; font-weight: bold; font-size: 16px;">医疗保险</h3>
+                        <p style="margin: 0; font-size: 14px; color: #666; line-height: 1.4;">报销比例50%以上, 女性满20年, 男性满25年可终身享受</p>
+                    </div>
+                </div>
+                <span class="toggle" style="color: #666; font-size: 14px; margin-left: 12px;">▼</span>
+            </div>
+            <div class="answer">
+                <div style="padding-bottom: 16px; border-bottom: 1px solid #eee; margin-bottom: 16px;"></div>
+
+                <div style="margin-bottom: 12px;">
+                    <p style="font-weight: bold; color: var(--md-sys-color-primary); margin-bottom: 8px;">特点</p>
+                    <p>① 职工医保参保人群分为单位职工、灵活就业人员</p>
+                    <p>② 单位职工单位缴纳10%、个人缴纳2%</p>
+                    <p>③ 灵活就业人员缴纳20%, 其中12%纳入统筹账户</p>
+                    <p>④ 可异地报销</p>
+                </div>
+
+                <div style="margin-bottom: 12px;">
+                    <p style="font-weight: bold; color: var(--md-sys-color-primary); margin-bottom: 8px;">累计时长</p>
+                    <p>男性需缴满25年, 女性20年</p>
+                    <p>温馨提示: 缴满后, 可终身享受医保待遇, 但是缴满时长后右没有达到退休年龄的, 建议继续缴费, 因为缴纳医保满足年限后只是保证退休后可以享受医保待遇。若退休前就停缴医保, 就意味着停缴期间不能再能享受医保待遇。</p>
+                </div>
+
+                <div style="margin-bottom: 12px;">
+                    <p style="font-weight: bold; color: var(--md-sys-color-primary); margin-bottom: 8px;">断缴影响</p>
+                    <p>① 断缴次月不能报销, 但年限会累计;</p>
+                    <p>② 少于3个月的, 重新缴费后次月可享受待遇;</p>
+                    <p>③ 断缴大于3个月的, 部分地区在重新交费后会设置不超6个月的等待期, 等待期内发生的医疗费用不列入报销范围;</p>
+                    <p>④ 断缴后可能会影响生育津贴领取 (职工医保)</p>
+                </div>
+
+                <div style="margin-bottom: 12px;">
+                    <p style="font-weight: bold; color: var(--md-sys-color-primary); margin-bottom: 8px;">报销原则</p>
+                    <p>两定点, 三目录, 起付线以上封顶线以下, 报销有比例限制和用药限制。</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 生育保险详情 - 完全照抄原生数据 -->
+        <div class="qa-item" style="margin-bottom: 16px;">
+            <div class="question" onclick="toggleAnswer(this)" style="padding: 20px 16px; cursor: pointer; display: flex; align-items: center; justify-content: space-between;">
+                <div style="display: flex; align-items: center; flex: 1;">
+                    <div style="width: 40px; height: 40px; background-color: #E91E63; border-radius: 8px; display: flex; align-items: center; justify-content: center; margin-right: 16px;">
+                        <span style="color: white; font-size: 18px;">🤱</span>
+                    </div>
+                    <div style="flex: 1;">
+                        <h3 style="margin: 0 0 4px 0; font-weight: bold; font-size: 16px;">生育保险</h3>
+                        <p style="margin: 0; font-size: 14px; color: #666; line-height: 1.4;">已合并到医保里面, 生育后可领取生育津贴</p>
+                    </div>
+                </div>
+                <span class="toggle" style="color: #666; font-size: 14px; margin-left: 12px;">▼</span>
+            </div>
+            <div class="answer">
+                <div style="padding-bottom: 16px; border-bottom: 1px solid #eee; margin-bottom: 16px;"></div>
+
+                <div style="margin-bottom: 12px;">
+                    <p style="font-weight: bold; color: var(--md-sys-color-primary); margin-bottom: 8px;">特点</p>
+                    <p>男女都要缴纳, 与医疗保险合并实施, 产假工资与生育津贴只能二选一</p>
+                </div>
+
+                <div style="margin-bottom: 12px;">
+                    <p style="font-weight: bold; color: var(--md-sys-color-primary); margin-bottom: 8px;">内容包括</p>
+                    <p>① 生育医疗费用: 产前检查、终止妊娠(含宫外孕终止妊娠)、分娩住院期间的费用(含合并症、并发症)以及计划生育医疗费用。</p>
+                    <p>② 生育津贴</p>
+                </div>
+
+                <div style="margin-bottom: 12px;">
+                    <p style="font-weight: bold; color: var(--md-sys-color-primary); margin-bottom: 8px;">领取条件</p>
+                    <p>① 连续缴费满1年 (部分地区6、9、10个月);</p>
+                    <p>② 生产当月及上月必需是参保状态</p>
+                </div>
+
+                <div style="margin-bottom: 12px;">
+                    <p style="font-weight: bold; color: var(--md-sys-color-primary); margin-bottom: 8px;">额度计算公式</p>
+                    <p>上年度单位人均月均工资 / 30 * 产假天数</p>
+                </div>
+
+                <div style="margin-bottom: 12px;">
+                    <p style="font-weight: bold; color: var(--md-sys-color-primary); margin-bottom: 8px;">温馨提示</p>
+                    <p>女方无工作无任何医保的可用男方生育保险享受生育医疗费用不享受生育津贴。</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 工伤保险详情 - 完全照抄原生数据 -->
+        <div class="qa-item" style="margin-bottom: 16px;">
+            <div class="question" onclick="toggleAnswer(this)" style="padding: 20px 16px; cursor: pointer; display: flex; align-items: center; justify-content: space-between;">
+                <div style="display: flex; align-items: center; flex: 1;">
+                    <div style="width: 40px; height: 40px; background-color: #FF9800; border-radius: 8px; display: flex; align-items: center; justify-content: center; margin-right: 16px;">
+                        <span style="color: white; font-size: 18px;">⚕️</span>
+                    </div>
+                    <div style="flex: 1;">
+                        <h3 style="margin: 0 0 4px 0; font-weight: bold; font-size: 16px;">工伤保险</h3>
+                        <p style="margin: 0; font-size: 14px; color: #666; line-height: 1.4;">对劳动者在工作期间或在上下班途中遭受意外伤害的经济补偿</p>
+                    </div>
+                </div>
+                <span class="toggle" style="color: #666; font-size: 14px; margin-left: 12px;">▼</span>
+            </div>
+            <div class="answer">
+                <div style="padding-bottom: 16px; border-bottom: 1px solid #eee; margin-bottom: 16px;"></div>
+
+                <div style="margin-bottom: 12px;">
+                    <p style="font-weight: bold; color: var(--md-sys-color-primary); margin-bottom: 8px;">特点</p>
+                    <p>工伤保险不能个人缴纳, 单位可为特殊人群单独购买 (如退休返聘、实习人员等)</p>
+                </div>
+
+                <div style="margin-bottom: 12px;">
+                    <p style="font-weight: bold; color: var(--md-sys-color-primary); margin-bottom: 8px;">工伤范围</p>
+                    <p>在工作期间因工作导致的意外伤害、职业病; 出差、上下班途中遭受意外伤害、si亡等</p>
+                </div>
+
+                <div style="margin-bottom: 12px;">
+                    <p style="font-weight: bold; color: var(--md-sys-color-primary); margin-bottom: 8px;">申请时间</p>
+                    <p>用人单位自事故伤害发生之日起或者被诊断、鉴定为职业病之日起30日内提出工伤认定申请 (个人提出时间为1年内)</p>
+                </div>
+
+                <div style="margin-bottom: 12px;">
+                    <p style="font-weight: bold; color: var(--md-sys-color-primary); margin-bottom: 8px;">重点</p>
+                    <p>① 发生意外后, 第一时间报警或报备给单位人事;</p>
+                    <p>② 保存相关证据, 不用医保卡就医</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 失业保险详情 - 完全照抄原生数据 -->
+        <div class="qa-item" style="margin-bottom: 16px;">
+            <div class="question" onclick="toggleAnswer(this)" style="padding: 20px 16px; cursor: pointer; display: flex; align-items: center; justify-content: space-between;">
+                <div style="display: flex; align-items: center; flex: 1;">
+                    <div style="width: 40px; height: 40px; background-color: #03A9F4; border-radius: 8px; display: flex; align-items: center; justify-content: center; margin-right: 16px;">
+                        <span style="color: white; font-size: 18px;">💼</span>
+                    </div>
+                    <div style="flex: 1;">
+                        <h3 style="margin: 0 0 4px 0; font-weight: bold; font-size: 16px;">失业保险</h3>
+                        <p style="margin: 0; font-size: 14px; color: #666; line-height: 1.4;">缴费满一年, 失业后按照缴费年限领取, 单次最长不超24个月</p>
+                    </div>
+                </div>
+                <span class="toggle" style="color: #666; font-size: 14px; margin-left: 12px;">▼</span>
+            </div>
+            <div class="answer">
+                <div style="padding-bottom: 16px; border-bottom: 1px solid #eee; margin-bottom: 16px;"></div>
+
+                <div style="margin-bottom: 12px;">
+                    <p style="font-weight: bold; color: var(--md-sys-color-primary); margin-bottom: 8px;">特点</p>
+                    <p>失业保险不能个人缴纳, 重新参加工作后需要申请停发</p>
+                </div>
+
+                <div style="margin-bottom: 12px;">
+                    <p style="font-weight: bold; color: var(--md-sys-color-primary); margin-bottom: 8px;">领取条件</p>
+                    <p>① 非本人自愿离职;</p>
+                    <p>② 失业前, 所在单位累计缴纳失业保险满1年</p>
+                </div>
+
+                <div style="margin-bottom: 12px;">
+                    <p style="font-weight: bold; color: var(--md-sys-color-primary); margin-bottom: 8px;">温馨提示</p>
+                    <p>未满16周岁或已依法享受基本养老待遇的、完全丧失劳动能力的、正在就学或服兵役的、正在用人单位参加社会保险的、登记信息造假的不能登记申请。</p>
+                </div>
+
+                <div style="margin-bottom: 12px;">
+                    <p style="font-weight: bold; color: var(--md-sys-color-primary); margin-bottom: 8px;">申请时限</p>
+                    <p>在失业后60天内进行失业登记</p>
+                </div>
+
+                <div style="margin-bottom: 12px;">
+                    <p style="font-weight: bold; color: var(--md-sys-color-primary); margin-bottom: 8px;">重点</p>
+                    <p>① 每月能领1000+ (每个城市不同), 最多能领24个月;</p>
+                    <p>② 失业金没有次数限制, 符合条件即可领取;</p>
+                    <p>③ 领取失业金期间可享受这些待遇: 代缴基本医疗保险费 (可领生育津贴)、医疗补助金、丧葬抚恤待遇、求职补贴等</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 住房公积金详情 - 完全照抄原生数据 -->
+        <div class="qa-item" style="margin-bottom: 16px;">
+            <div class="question" onclick="toggleAnswer(this)" style="padding: 20px 16px; cursor: pointer; display: flex; align-items: center; justify-content: space-between;">
+                <div style="display: flex; align-items: center; flex: 1;">
+                    <div style="width: 40px; height: 40px; background-color: #9C27B0; border-radius: 8px; display: flex; align-items: center; justify-content: center; margin-right: 16px;">
+                        <span style="color: white; font-size: 18px;">🏠</span>
+                    </div>
+                    <div style="flex: 1;">
+                        <h3 style="margin: 0 0 4px 0; font-weight: bold; font-size: 16px;">住房公积金</h3>
+                        <p style="margin: 0; font-size: 14px; color: #666; line-height: 1.4;">租房、建房、买房、翻新房子、装修、重大疾病都可以使用</p>
+                    </div>
+                </div>
+                <span class="toggle" style="color: #666; font-size: 14px; margin-left: 12px;">▼</span>
+            </div>
+            <div class="answer">
+                <div style="padding-bottom: 16px; border-bottom: 1px solid #eee; margin-bottom: 16px;"></div>
+
+                <div style="margin-bottom: 12px;">
+                    <p style="font-weight: bold; color: var(--md-sys-color-primary); margin-bottom: 8px;">特点</p>
+                    <p>单位和个人均可缴纳, 可中断</p>
+                </div>
+
+                <div style="margin-bottom: 12px;">
+                    <p style="font-weight: bold; color: var(--md-sys-color-primary); margin-bottom: 8px;">用途</p>
+                    <p>① 住房型: 买房、租房、翻新、装修</p>
+                    <p>② 非住房型: 离职、大病、低保、出国、si亡、退休</p>
+                </div>
+
+                <div style="margin-bottom: 12px;">
+                    <p style="font-weight: bold; color: var(--md-sys-color-primary); margin-bottom: 8px;">缴纳比例</p>
+                    <p>① 单位购买的, 单位和个人按1:1缴纳</p>
+                    <p>② 个人购买的费用全部自己出</p>
+                </div>
+
+                <div style="margin-bottom: 12px;">
+                    <p style="font-weight: bold; color: var(--md-sys-color-primary); margin-bottom: 8px;">重点</p>
+                    <p>① 公积金贷款买房利率低, 但是断缴不能申请;</p>
+                    <p>② 公积金每年7月有年息;</p>
+                    <p>③ 公积金贷款有上限</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 底部间距 -->
+        <div style="height: 100px;"></div>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+
+    <!-- 额外的调试脚本 -->
+    <script>
+        // 确保页面加载后初始化展开功能
+        document.addEventListener('DOMContentLoaded', function() {
+            // 检查是否有toggleAnswer函数
+            console.log('toggleAnswer function available:', typeof toggleAnswer !== 'undefined');
+
+            // 为所有question元素添加点击事件监听器
+            const questions = document.querySelectorAll('.question');
+            console.log('Found questions:', questions.length);
+
+            questions.forEach(question => {
+                question.addEventListener('click', function() {
+                    console.log('Question clicked!');
+                    if (typeof toggleAnswer === 'function') {
+                        toggleAnswer(this);
+                    } else {
+                        console.error('toggleAnswer function not found!');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

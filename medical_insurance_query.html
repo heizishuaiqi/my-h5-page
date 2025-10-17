@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>医保查询 - 医保社保知识科普</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>医保查询</h1>
+        <p class="text-center" style="color: var(--md-sys-color-on-surface-variant); margin-bottom: 24px;">查看个人医保账户信息和缴费记录</p>
+
+        <!-- 账户余额卡片 -->
+        <div class="balance-card">
+            <div style="text-align: center; padding: 32px 24px;">
+                <h3 style="margin: 0 0 12px 0; font-size: 18px; color: var(--md-sys-color-on-surface-variant);">个人账户余额</h3>
+                <div style="font-size: 36px; font-weight: bold; color: var(--md-sys-color-primary); margin: 0;">8,756.21元</div>
+            </div>
+        </div>
+
+        <!-- 功能说明卡片 -->
+        <div class="content-card" style="background-color: var(--md-sys-color-primary-container); border-radius: 12px;">
+            <h3 style="color: var(--md-sys-color-on-primary-container); margin-bottom: 12px;">⚠️ 功能为演示</h3>
+            <p style="color: var(--md-sys-color-on-primary-container); line-height: 1.6; margin: 0;">
+                当前页面为功能演示，所示数据并非您的真实个人信息。真实数据查询通常需要通过国家官方App或授权渠道登录后访问。
+            </p>
+        </div>
+
+        <!-- 功能按钮 -->
+        <div style="display: flex; flex-direction: column; gap: 16px; margin: 24px 0;">
+            <button class="function-button" onclick="viewPaymentHistory()">
+                <div style="display: flex; align-items: center; gap: 12px;">
+                    <span style="font-size: 24px;">📋</span>
+                    <div style="text-align: left;">
+                        <h4 style="margin: 0; font-size: 16px;">查看缴费记录</h4>
+                        <p style="margin: 4px 0 0 0; font-size: 14px; color: var(--md-sys-color-on-surface-variant);">查看历史医保缴费详情</p>
+                    </div>
+                </div>
+                <span style="font-size: 18px; color: var(--md-sys-color-on-surface-variant);">›</span>
+            </button>
+
+            <button class="function-button" onclick="viewConsumptionHistory()">
+                <div style="display: flex; align-items: center; gap: 12px;">
+                    <span style="font-size: 24px;">💰</span>
+                    <div style="text-align: left;">
+                        <h4 style="margin: 0; font-size: 16px;">查看消费记录</h4>
+                        <p style="margin: 4px 0 0 0; font-size: 14px; color: var(--md-sys-color-on-surface-variant);">查看医保使用和报销记录</p>
+                    </div>
+                </div>
+                <span style="font-size: 18px; color: var(--md-sys-color-on-surface-variant);">›</span>
+            </button>
+
+            <button class="function-button" onclick="viewAccountInfo()">
+                <div style="display: flex; align-items: center; gap: 12px;">
+                    <span style="font-size: 24px;">👤</span>
+                    <div style="text-align: left;">
+                        <h4 style="margin: 0; font-size: 16px;">账户信息</h4>
+                        <p style="margin: 4px 0 0 0; font-size: 14px; color: var(--md-sys-color-on-surface-variant);">查看个人参保基本信息</p>
+                    </div>
+                </div>
+                <span style="font-size: 18px; color: var(--md-sys-color-on-surface-variant);">›</span>
+            </button>
+        </div>
+
+        <!-- 账户详情展示区域 -->
+        <div id="accountDetails" style="display: none;"></div>
+
+        <!-- 缴费记录展示区域 -->
+        <div id="paymentHistory" style="display: none;">
+            <div class="content-card">
+                <h3>📋 缴费记录</h3>
+                <div class="data-table">
+                    <div class="table-content">
+                        <div class="table-row">
+                            <div class="table-cell header">缴费月份</div>
+                            <div class="table-cell header">缴费金额</div>
+                            <div class="table-cell header">状态</div>
+                        </div>
+                        <div class="table-row">
+                            <div class="table-cell">2025年01月</div>
+                            <div class="table-cell">341.52元</div>
+                            <div class="table-cell">已缴费</div>
+                        </div>
+                        <div class="table-row">
+                            <div class="table-cell">2024年12月</div>
+                            <div class="table-cell">341.52元</div>
+                            <div class="table-cell">已缴费</div>
+                        </div>
+                        <div class="table-row">
+                            <div class="table-cell">2024年11月</div>
+                            <div class="table-cell">341.52元</div>
+                            <div class="table-cell">已缴费</div>
+                        </div>
+                        <div class="table-row">
+                            <div class="table-cell">2024年10月</div>
+                            <div class="table-cell">341.52元</div>
+                            <div class="table-cell">已缴费</div>
+                        </div>
+                        <div class="table-row">
+                            <div class="table-cell">2024年09月</div>
+                            <div class="table-cell">341.52元</div>
+                            <div class="table-cell">已缴费</div>
+                        </div>
+                    </div>
+                </div>
+                <button onclick="hideDetails()" style="
+                    margin-top: 16px;
+                    padding: 8px 16px;
+                    background-color: var(--md-sys-color-surface-variant);
+                    color: var(--md-sys-color-on-surface-variant);
+                    border: none;
+                    border-radius: 8px;
+                    cursor: pointer;
+                ">收起记录</button>
+            </div>
+        </div>
+
+        <!-- 消费记录展示区域 -->
+        <div id="consumptionHistory" style="display: none;">
+            <div class="content-card">
+                <h3>💰 消费记录</h3>
+                <div class="data-table">
+                    <div class="table-content">
+                        <div class="table-row">
+                            <div class="table-cell header">日期</div>
+                            <div class="table-cell header">医院</div>
+                            <div class="table-cell header">金额</div>
+                        </div>
+                        <div class="table-row">
+                            <div class="table-cell">2025-01-15</div>
+                            <div class="table-cell">北京医院</div>
+                            <div class="table-cell">-186.50元</div>
+                        </div>
+                        <div class="table-row">
+                            <div class="table-cell">2024-12-28</div>
+                            <div class="table-cell">协和医院</div>
+                            <div class="table-cell">-423.80元</div>
+                        </div>
+                        <div class="table-row">
+                            <div class="table-cell">2024-11-12</div>
+                            <div class="table-cell">中日友好医院</div>
+                            <div class="table-cell">-89.20元</div>
+                        </div>
+                        <div class="table-row">
+                            <div class="table-cell">2024-10-08</div>
+                            <div class="table-cell">安贞医院</div>
+                            <div class="table-cell">-167.30元</div>
+                        </div>
+                    </div>
+                </div>
+                <button onclick="hideDetails()" style="
+                    margin-top: 16px;
+                    padding: 8px 16px;
+                    background-color: var(--md-sys-color-surface-variant);
+                    color: var(--md-sys-color-on-surface-variant);
+                    border: none;
+                    border-radius: 8px;
+                    cursor: pointer;
+                ">收起记录</button>
+            </div>
+        </div>
+
+        <!-- 账户信息展示区域 -->
+        <div id="accountInfoDetails" style="display: none;">
+            <div class="content-card">
+                <h3>👤 账户信息</h3>
+                <div style="display: flex; flex-direction: column; gap: 12px;">
+                    <div style="display: flex; justify-content: space-between; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--md-sys-color-surface-variant);">
+                        <span style="font-weight: 600;">参保状态：</span>
+                        <span style="color: var(--green-bg);">正常参保</span>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--md-sys-color-surface-variant);">
+                        <span style="font-weight: 600;">参保类型：</span>
+                        <span>职工基本医疗保险</span>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--md-sys-color-surface-variant);">
+                        <span style="font-weight: 600;">参保单位：</span>
+                        <span>北京某科技公司</span>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--md-sys-color-surface-variant);">
+                        <span style="font-weight: 600;">首次参保时间：</span>
+                        <span>2018年03月</span>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; align-items: center; padding: 8px 0;">
+                        <span style="font-weight: 600;">累计缴费月数：</span>
+                        <span style="color: var(--md-sys-color-primary); font-weight: 600;">84个月</span>
+                    </div>
+                </div>
+                <button onclick="hideDetails()" style="
+                    margin-top: 16px;
+                    padding: 8px 16px;
+                    background-color: var(--md-sys-color-surface-variant);
+                    color: var(--md-sys-color-on-surface-variant);
+                    border: none;
+                    border-radius: 8px;
+                    cursor: pointer;
+                ">收起信息</button>
+            </div>
+        </div>
+
+        <!-- 数据来源说明 -->
+        <div style="text-align: center; padding: 24px 0; font-size: 12px; color: var(--md-sys-color-on-surface-variant);">
+            <p style="margin: 0;">数据来源：国家医保服务平台</p>
+            <p style="margin: 4px 0 0 0;">更新时间：2025-07-01</p>
+        </div>
+
+        <!-- 底部间距 -->
+        <div style="height: 100px;"></div>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+        // 查看缴费记录
+        function viewPaymentHistory() {
+            hideAllDetails();
+            document.getElementById('paymentHistory').style.display = 'block';
+            document.getElementById('paymentHistory').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // 查看消费记录
+        function viewConsumptionHistory() {
+            hideAllDetails();
+            document.getElementById('consumptionHistory').style.display = 'block';
+            document.getElementById('consumptionHistory').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // 查看账户信息
+        function viewAccountInfo() {
+            hideAllDetails();
+            document.getElementById('accountInfoDetails').style.display = 'block';
+            document.getElementById('accountInfoDetails').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // 隐藏详情
+        function hideDetails() {
+            hideAllDetails();
+        }
+
+        // 隐藏所有详情区域
+        function hideAllDetails() {
+            document.getElementById('paymentHistory').style.display = 'none';
+            document.getElementById('consumptionHistory').style.display = 'none';
+            document.getElementById('accountInfoDetails').style.display = 'none';
+        }
+    </script>
+</body>
+</html>

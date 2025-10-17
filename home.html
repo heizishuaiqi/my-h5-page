@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>首页 - 医保社保知识科普</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Hero横幅 - 完全复制原生设计 -->
+        <div class="hero-banner">
+            <img src="assets/images/hero_banner.webp" alt="首页横幅" onerror="this.style.display='none'">
+        </div>
+
+        <!-- 快速查询标题 - 与原生完全一致 -->
+        <h2>快速查询</h2>
+
+        <!-- 快速功能入口 - 使用原生JSON数据，2列网格布局 -->
+        <div class="quick-actions-grid">
+            <div class="action-item red-bg" onclick="goToMinimumWage()">
+                <div class="content">
+                    <h3>最低工资</h3>
+                    <p>各地工资详情</p>
+                </div>
+                <div class="icon">💰</div>
+            </div>
+
+            <div class="action-item teal-bg" onclick="goToContributionRatio()">
+                <div class="content">
+                    <h3>缴纳比例</h3>
+                    <p>企业个人缴纳比例</p>
+                </div>
+                <div class="icon">📊</div>
+            </div>
+
+            <div class="action-item purple-bg" onclick="goToDrugDirectory()">
+                <div class="content">
+                    <h3>药品名录</h3>
+                    <p>医保包含药品目录</p>
+                </div>
+                <div class="icon">📚</div>
+            </div>
+
+            <div class="action-item pink-bg" onclick="goToMaternityAllowance()">
+                <div class="content">
+                    <h3>生育津贴</h3>
+                    <p>生育补贴政策</p>
+                </div>
+                <div class="icon">🤱</div>
+            </div>
+
+            <div class="action-item green-bg" onclick="goToTaxCalculator()">
+                <div class="content">
+                    <h3>个税计算</h3>
+                    <p>个人所得税计算器</p>
+                </div>
+                <div class="icon">🧮</div>
+            </div>
+
+            <div class="action-item blue-bg" onclick="goToReimbursementProcess()">
+                <div class="content">
+                    <h3>报销流程</h3>
+                    <p>医保报销详细指南</p>
+                </div>
+                <div class="icon">📋</div>
+            </div>
+        </div>
+
+        <!-- 精彩资讯标题 - 与原生完全一致 -->
+        <h2>精彩资讯</h2>
+
+        <!-- 精彩资讯列表 - 使用原生news_articles.json的完全相同数据 -->
+        <div class="news-list">
+            <div class="news-item" onclick="openNewsDetail('速看！医保省钱6个小技巧')">
+                <img src="assets/images/logo.webp" alt="速看！医保省钱6个小技巧" onerror="this.src='assets/images/placeholder.png'">
+                <div class="news-content">
+                    <h3>速看！医保省钱6个小技巧</h3>
+                    <p>掌握正确的医保使用方法，选择定点机构、激活电子凭证等，让看病既省钱又方便</p>
+                </div>
+            </div>
+
+            <div class="news-item" onclick="openNewsDetail('医保报销起付线和封顶线详解')">
+                <img src="assets/images/logo.webp" alt="医保报销起付线和封顶线详解" onerror="this.src='assets/images/placeholder.png'">
+                <div class="news-content">
+                    <h3>医保报销起付线和封顶线详解</h3>
+                    <p>了解医保报销的起付线、封顶线和报销比例，掌握北京市医保待遇标准</p>
+                </div>
+            </div>
+
+            <div class="news-item" onclick="openNewsDetail('2025年医保新规全解析')">
+                <img src="assets/images/logo.webp" alt="2025年医保新规全解析" onerror="this.src='assets/images/placeholder.png'">
+                <div class="news-content">
+                    <h3>2025年医保新规全解析</h3>
+                    <p>异地就医更便捷、集采降价惠民生、医保个人账户跨省共济等多项新规落地</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 底部间距 - 与原生一致的100dp -->
+        <div style="height: 100px;"></div>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

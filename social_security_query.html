@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>社保查询 - 医保社保知识科普</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>社保查询</h1>
+        <p class="text-center" style="color: var(--md-sys-color-on-surface-variant); margin-bottom: 24px;">查看个人社保各险种参保和缴费情况</p>
+
+        <!-- 养老保险账户 -->
+        <div class="content-card">
+            <h3 style="color: var(--md-sys-color-primary); margin-bottom: 16px; display: flex; align-items: center; gap: 8px;">
+                <span>👴</span>
+                养老保险账户
+            </h3>
+            <hr style="margin: 12px 0; border: none; height: 1px; background-color: var(--md-sys-color-surface-variant);">
+
+            <div style="display: flex; flex-direction: column; gap: 12px;">
+                <div style="display: flex; justify-content: space-between; align-items: center; padding: 8px 0;">
+                    <span style="font-weight: 600;">累计缴费月数:</span>
+                    <span style="color: var(--md-sys-color-primary); font-weight: 600;">128个月</span>
+                </div>
+                <div style="display: flex; justify-content: space-between; align-items: center; padding: 8px 0;">
+                    <span style="font-weight: 600;">当前账户总额:</span>
+                    <span style="color: var(--green-bg); font-weight: 600;">120,540.88元</span>
+                </div>
+                <div style="display: flex; justify-content: space-between; align-items: center; padding: 8px 0;">
+                    <span style="font-weight: 600;">个人账户状态:</span>
+                    <span style="color: var(--green-bg);">正常缴费</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 失业保险账户 -->
+        <div class="content-card">
+            <h3 style="color: var(--md-sys-color-primary); margin-bottom: 16px; display: flex; align-items: center; gap: 8px;">
+                <span>💼</span>
+                失业保险账户
+            </h3>
+            <hr style="margin: 12px 0; border: none; height: 1px; background-color: var(--md-sys-color-surface-variant);">
+
+            <div style="display: flex; flex-direction: column; gap: 12px;">
+                <div style="display: flex; justify-content: space-between; align-items: center; padding: 8px 0;">
+                    <span style="font-weight: 600;">累计缴费月数:</span>
+                    <span style="color: var(--md-sys-color-primary); font-weight: 600;">128个月</span>
+                </div>
+                <div style="display: flex; justify-content: space-between; align-items: center; padding: 8px 0;">
+                    <span style="font-weight: 600;">当前状态:</span>
+                    <span style="color: var(--green-bg);">正常</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 工伤保险账户 -->
+        <div class="content-card">
+            <h3 style="color: var(--md-sys-color-primary); margin-bottom: 16px; display: flex; align-items: center; gap: 8px;">
+                <span>🏥</span>
+                工伤保险账户
+            </h3>
+            <hr style="margin: 12px 0; border: none; height: 1px; background-color: var(--md-sys-color-surface-variant);">
+
+            <div style="display: flex; flex-direction: column; gap: 12px;">
+                <div style="display: flex; justify-content: space-between; align-items: center; padding: 8px 0;">
+                    <span style="font-weight: 600;">参保状态:</span>
+                    <span style="color: var(--green-bg);">正常参保</span>
+                </div>
+                <div style="display: flex; justify-content: space-between; align-items: center; padding: 8px 0;">
+                    <span style="font-weight: 600;">历史工伤记录:</span>
+                    <span>无</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 生育保险账户 -->
+        <div class="content-card">
+            <h3 style="color: var(--md-sys-color-primary); margin-bottom: 16px; display: flex; align-items: center; gap: 8px;">
+                <span>🤱</span>
+                生育保险账户
+            </h3>
+            <hr style="margin: 12px 0; border: none; height: 1px; background-color: var(--md-sys-color-surface-variant);">
+
+            <div style="display: flex; flex-direction: column; gap: 12px;">
+                <div style="display: flex; justify-content: space-between; align-items: center; padding: 8px 0;">
+                    <span style="font-weight: 600;">参保状态:</span>
+                    <span style="color: var(--green-bg);">正常参保</span>
+                </div>
+                <div style="display: flex; justify-content: space-between; align-items: center; padding: 8px 0;">
+                    <span style="font-weight: 600;">累计缴费月数:</span>
+                    <span style="color: var(--md-sys-color-primary); font-weight: 600;">128个月</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 功能按钮区域 -->
+        <div style="display: flex; flex-direction: column; gap: 16px; margin: 24px 0;">
+            <button class="function-button" onclick="viewContributionDetails()">
+                <div style="display: flex; align-items: center; gap: 12px;">
+                    <span style="font-size: 24px;">📊</span>
+                    <div style="text-align: left;">
+                        <h4 style="margin: 0; font-size: 16px;">缴费明细查询</h4>
+                        <p style="margin: 4px 0 0 0; font-size: 14px; color: var(--md-sys-color-on-surface-variant);">查看各险种历史缴费记录</p>
+                    </div>
+                </div>
+                <span style="font-size: 18px; color: var(--md-sys-color-on-surface-variant);">›</span>
+            </button>
+
+            <button class="function-button" onclick="viewBenefitHistory()">
+                <div style="display: flex; align-items: center; gap: 12px;">
+                    <span style="font-size: 24px;">💰</span>
+                    <div style="text-align: left;">
+                        <h4 style="margin: 0; font-size: 16px;">待遇享受记录</h4>
+                        <p style="margin: 4px 0 0 0; font-size: 14px; color: var(--md-sys-color-on-surface-variant);">查看社保待遇发放记录</p>
+                    </div>
+                </div>
+                <span style="font-size: 18px; color: var(--md-sys-color-on-surface-variant);">›</span>
+            </button>
+
+            <button class="function-button" onclick="viewTransferHistory()">
+                <div style="display: flex; align-items: center; gap: 12px;">
+                    <span style="font-size: 24px;">🔄</span>
+                    <div style="text-align: left;">
+                        <h4 style="margin: 0; font-size: 16px;">转移记录</h4>
+                        <p style="margin: 4px 0 0 0; font-size: 14px; color: var(--md-sys-color-on-surface-variant);">查看社保关系转移记录</p>
+                    </div>
+                </div>
+                <span style="font-size: 18px; color: var(--md-sys-color-on-surface-variant);">›</span>
+            </button>
+        </div>
+
+        <!-- 缴费明细展示区域 -->
+        <div id="contributionDetails" style="display: none;">
+            <div class="content-card">
+                <h3>📊 近期缴费明细</h3>
+                <div class="data-table">
+                    <div class="table-content">
+                        <div class="table-row">
+                            <div class="table-cell header" style="flex: 1;">缴费月份</div>
+                            <div class="table-cell header" style="flex: 1;">险种</div>
+                            <div class="table-cell header" style="flex: 1;">金额</div>
+                        </div>
+                        <div class="table-row">
+                            <div class="table-cell" style="flex: 1;">2025年01月</div>
+                            <div class="table-cell" style="flex: 1;">养老保险</div>
+                            <div class="table-cell" style="flex: 1;">892.16元</div>
+                        </div>
+                        <div class="table-row">
+                            <div class="table-cell" style="flex: 1;">2025年01月</div>
+                            <div class="table-cell" style="flex: 1;">失业保险</div>
+                            <div class="table-cell" style="flex: 1;">28.40元</div>
+                        </div>
+                        <div class="table-row">
+                            <div class="table-cell" style="flex: 1;">2025年01月</div>
+                            <div class="table-cell" style="flex: 1;">工伤保险</div>
+                            <div class="table-cell" style="flex: 1;">9.47元</div>
+                        </div>
+                        <div class="table-row">
+                            <div class="table-cell" style="flex: 1;">2024年12月</div>
+                            <div class="table-cell" style="flex: 1;">养老保险</div>
+                            <div class="table-cell" style="flex: 1;">892.16元</div>
+                        </div>
+                        <div class="table-row">
+                            <div class="table-cell" style="flex: 1;">2024年12月</div>
+                            <div class="table-cell" style="flex: 1;">失业保险</div>
+                            <div class="table-cell" style="flex: 1;">28.40元</div>
+                        </div>
+                    </div>
+                </div>
+                <button onclick="hideAllDetails()" class="secondary-button">收起明细</button>
+            </div>
+        </div>
+
+        <!-- 待遇享受记录展示区域 -->
+        <div id="benefitHistory" style="display: none;">
+            <div class="content-card">
+                <h3>💰 待遇享受记录</h3>
+                <div style="padding: 20px; text-align: center; color: var(--md-sys-color-on-surface-variant);">
+                    <p style="font-size: 16px; margin: 0;">暂无待遇享受记录</p>
+                    <p style="font-size: 14px; margin: 8px 0 0 0;">当您符合条件时，相关待遇记录将在此显示</p>
+                </div>
+                <button onclick="hideAllDetails()" class="secondary-button">收起记录</button>
+            </div>
+        </div>
+
+        <!-- 转移记录展示区域 -->
+        <div id="transferHistory" style="display: none;">
+            <div class="content-card">
+                <h3>🔄 转移记录</h3>
+                <div class="data-table">
+                    <div class="table-content">
+                        <div class="table-row">
+                            <div class="table-cell header">转移时间</div>
+                            <div class="table-cell header">转出地</div>
+                            <div class="table-cell header">转入地</div>
+                        </div>
+                        <div class="table-row">
+                            <div class="table-cell">2020年06月</div>
+                            <div class="table-cell">上海市</div>
+                            <div class="table-cell">北京市</div>
+                        </div>
+                    </div>
+                </div>
+                <button onclick="hideAllDetails()" class="secondary-button">收起记录</button>
+            </div>
+        </div>
+
+        <!-- 功能说明卡片 -->
+        <div class="content-card" style="background-color: var(--md-sys-color-primary-container); border-radius: 12px;">
+            <h3 style="color: var(--md-sys-color-on-primary-container); margin-bottom: 12px;">⚠️ 功能为演示</h3>
+            <p style="color: var(--md-sys-color-on-primary-container); line-height: 1.6; margin: 0;">
+                当前页面为功能演示，所示数据并非您的真实个人信息。真实数据查询通常需要通过国家官方App或授权渠道登录后访问。
+            </p>
+        </div>
+
+        <!-- 数据来源说明 -->
+        <div style="text-align: center; padding: 24px 0; font-size: 12px; color: var(--md-sys-color-on-surface-variant);">
+            <p style="margin: 0;">数据来源：国家社会保险公共服务平台</p>
+            <p style="margin: 4px 0 0 0;">更新时间：2025-07-01</p>
+        </div>
+
+        <!-- 底部间距 -->
+        <div style="height: 100px;"></div>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+        // 查看缴费明细
+        function viewContributionDetails() {
+            hideAllDetails();
+            document.getElementById('contributionDetails').style.display = 'block';
+            document.getElementById('contributionDetails').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // 查看待遇享受记录
+        function viewBenefitHistory() {
+            hideAllDetails();
+            document.getElementById('benefitHistory').style.display = 'block';
+            document.getElementById('benefitHistory').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // 查看转移记录
+        function viewTransferHistory() {
+            hideAllDetails();
+            document.getElementById('transferHistory').style.display = 'block';
+            document.getElementById('transferHistory').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // 隐藏所有详情区域
+        function hideAllDetails() {
+            document.getElementById('contributionDetails').style.display = 'none';
+            document.getElementById('benefitHistory').style.display = 'none';
+            document.getElementById('transferHistory').style.display = 'none';
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人中心 - 医保社保知识科普</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 应用信息卡片 - 完全照抄原生设计 -->
+        <div class="content-card" style="background-color: var(--md-sys-color-primary-container); text-align: center; padding: 16px;">
+            <img src="assets/images/logo.webp" alt="应用Logo" style="width: 80px; height: 80px; margin-bottom: 8px;" onerror="this.style.display='none'">
+            <h2 style="color: var(--md-sys-color-on-primary-container); margin: 8px 0; font-size: 20px; font-weight: bold;">医保社保知识科普</h2>
+            <p style="color: var(--md-sys-color-on-primary-container); margin: 0; font-size: 14px; opacity: 0.8;">您的医保社保知识科普助手</p>
+        </div>
+
+        <!-- 更多信息标题 - 与原生完全一致 -->
+        <h2 style="font-size: 18px; font-weight: bold; padding: 8px 0; margin: 16px 0 8px 0;">更多信息</h2>
+
+        <!-- 菜单列表 - 使用原生profile_menu.json的完全相同数据 -->
+        <div class="profile-menu">
+            <div class="profile-menu-item" onclick="openPrivacyPolicy()">
+                <div class="icon">🔒</div>
+                <div class="text">
+                    <h4>隐私政策</h4>
+                    <p>了解我们如何保护您的隐私</p>
+                </div>
+                <div class="arrow">›</div>
+            </div>
+
+            <div class="profile-menu-item" onclick="openUserAgreement()">
+                <div class="icon">📄</div>
+                <div class="text">
+                    <h4>用户协议</h4>
+                    <p>查看服务条款和使用协议</p>
+                </div>
+                <div class="arrow">›</div>
+            </div>
+
+            <div class="profile-menu-item" onclick="openHelpCenter()">
+                <div class="icon">❓</div>
+                <div class="text">
+                    <h4>帮助中心</h4>
+                    <p>意见反馈与建议</p>
+                </div>
+                <div class="arrow">›</div>
+            </div>
+        </div>
+
+        <!-- 版本信息卡片 - 完全照抄原生设计 -->
+        <div class="content-card" style="background-color: var(--md-sys-color-surface-variant); opacity: 0.5; text-align: center;">
+            <p style="font-size: 14px; font-weight: 500; color: var(--md-sys-color-on-surface-variant); opacity: 0.8; margin-bottom: 4px;">版本信息</p>
+            <p style="font-size: 12px; color: var(--md-sys-color-on-surface-variant); opacity: 0.6; margin-bottom: 4px;">V1.0.5</p>
+            <p style="font-size: 10px; color: var(--md-sys-color-on-surface-variant); opacity: 0.5; margin: 0;">© 2025 医保社保知识科普</p>
+        </div>
+
+        <!-- 底部间距 - 与原生一致的100dp -->
+        <div style="height: 100px;"></div>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
